@@ -97,7 +97,7 @@
     <dependency>
       <groupId>org.webjars</groupId>
       <artifactId>video-js</artifactId>
-      <version>4.11.4</version>
+      <version>7.1.0</version>
 	</dependency>
     <dependency>
       <groupId>org.webjars</groupId>
